@@ -70,6 +70,7 @@ jobs:
           MAX_CHECK_NODES: ${{ github.event.inputs.max_nodes || '150' }}
           CHECK_RETRIES: '1'
           EDGE_PER_NODE: '3'
+          EDGE_HOSTS: 'www.5199dy.com:2083,saas.072159.xyz:8443,spring.io:2087,www.vmware.com:443,www.deepl.com:443,172.64.229.139:443'
           MIN_SUCCESS_RATIO: '0'
         run: python vpngate.py
 
